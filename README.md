@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SIKEBAS — Sistem Pendukung Keputusan Kelayakan Beasiswa Mahasiswa (Fuzzy Sugeno)
 
 Aplikasi Web **SIKEBAS** dibangun menggunakan **PHP 8** dan **MySQL** untuk memenuhi proyek **Ujian Akhir Semester (UAS) — Sistem Pakar (COM620305)**, Program Studi S1 Sistem Informasi, FMIPA Universitas Lampung.
@@ -59,3 +60,6 @@ php tests/verify_test_cases.php
 
 ## 4. Kustomisasi Identitas Kelompok
 Buka `src/config.php` lalu ubah konstanta `GROUP_IDENTITY` dengan Nama Lengkap, NPM, dan pembagian tugas 4 anggota kelompok Anda.
+=======
+# SIKEBAS
+>>>>>>> bf65c91855516e187e26d856824c3ca9ad72fd34
